@@ -31,7 +31,7 @@ Software Engineering student at **SDU Sønderborg** (Denmark) and Physics studen
 ### Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,nodejs,cs,dotnet,laravel,php,tailwind,supabase,postgres,redis,mongodb,docker,git&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,cs,dotnet,laravel,php,tailwind,supabase,postgres,redis,mongodb,docker,git&perline=8&theme=dark" />
 </p>
 
 ---
@@ -40,13 +40,11 @@ Software Engineering student at **SDU Sønderborg** (Denmark) and Physics studen
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [**RAG Engine**](https://rag-engine-gamma.vercel.app) | Document Q&A from scratch — vector search, reranking, cited answers, three domain skins | Next.js · TypeScript · Supabase/pgvector · Cohere |
-| [**Routr**](https://routr-rosy.vercel.app) | Flight search with multi-airport group selection and open-jaw route optimization | Next.js · TypeScript · Duffel API · Redis |
-| [**Strikepool**](https://github.com/DavidSerret/strikepool) | Table reservation system with WhatsApp confirmation flow | Next.js · TypeScript · Supabase |
-| [**DialysisX**](https://github.com/DavidSerret/dialysisX) | Gamified cycling simulation for dialysis ward patients | React Native · ASP.NET Core · C# · MongoDB |
-| [**Happinest**](https://github.com/DavidSerret/Pet-Shelter) | Adoption and volunteer platform for animal shelters | Laravel · PHP · MySQL |
-| [**DeskUp**](https://github.com/DavidSerret/DeskUp) | IoT monitoring for height-adjustable desks | Laravel · MQTT · Tailwind |
-| [**HPO Analyzer**](https://github.com/DavidSerret/HPO) | Desktop tool for industrial heating system analysis | C# · Avalonia · .NET |
+| [**Hazier**](https://github.com/DavidSerret/Hazier) ([live](https://davidserret.github.io/Hazier/)) | Forecasts when smoke from fires in Sumatra and Borneo will reach Malaysia and Singapore, and where it comes from | Python · TypeScript · NASA FIRMS · ECMWF · CAMS |
+| [**RAG Engine**](https://github.com/DavidSerret/rag-engine) ([live](https://rag-engine-gamma.vercel.app)) | Question answering over your own documents, with vector search, reranking and cited answers | Next.js · TypeScript · Supabase/pgvector · Cohere |
+| [**SiniMaps**](https://github.com/DavidSerret/sinimaps) ([live](https://davidserret.github.io/sinimaps/)) | Personal travel map that works offline and syncs between devices | React · TypeScript · Google Maps · Supabase |
+
+**Also:** [Routr](https://github.com/DavidSerret/routr) (flight search), [HPO Analyzer](https://github.com/DavidSerret/HPO) (team project with Danfoss) and [DeskUp](https://github.com/DavidSerret/DeskUp) (team project, IoT desks).
 
 ---
 
