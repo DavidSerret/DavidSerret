@@ -22,6 +22,63 @@
 
 ---
 
+### Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DavidSerret/Hazier"><img src="screenshots/hazier.jpg" alt="Hazier" width="100%"/></a>
+      <br/><a href="https://github.com/DavidSerret/Hazier"><b>Hazier</b></a>
+      <br/>When wildfire smoke will reach Malaysia and Singapore
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DavidSerret/rag-engine"><img src="screenshots/rag-engine.jpg" alt="RAG Engine" width="100%"/></a>
+      <br/><a href="https://github.com/DavidSerret/rag-engine"><b>RAG Engine</b></a>
+      <br/>Answers about your documents, with their sources
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DavidSerret/sinimaps"><img src="screenshots/sinimaps.jpg" alt="SiniMaps" width="100%"/></a>
+      <br/><a href="https://github.com/DavidSerret/sinimaps"><b>SiniMaps</b></a>
+      <br/>A travel map that works offline
+    </td>
+  </tr>
+</table>
+
+### University projects
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://github.com/DavidSerret/HPO"><img src="screenshots/hpo.jpg" alt="HPO Analyzer" width="100%"/></a>
+      <br/><a href="https://github.com/DavidSerret/HPO"><b>HPO Analyzer</b></a>
+      <br/>Hourly planning of heat production, with Danfoss
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/DavidSerret/DeskUp"><img src="screenshots/deskup.jpg" alt="DeskUp" width="100%"/></a>
+      <br/><a href="https://github.com/DavidSerret/DeskUp"><b>DeskUp</b></a>
+      <br/>Height-adjustable desks of an office, with LINAK
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/HS-Carlos/DialysisX"><img src="screenshots/dialysisx.jpg" alt="DialysisX" width="100%"/></a>
+      <br/><a href="https://github.com/HS-Carlos/DialysisX"><b>DialysisX</b></a>
+      <br/>Shared virtual bike rides during dialysis
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/DavidSerret/Pet-Shelter"><img src="screenshots/happinest.jpg" alt="Happinest" width="100%"/></a>
+      <br/><a href="https://github.com/DavidSerret/Pet-Shelter"><b>Happinest</b></a>
+      <br/>Website of an animal shelter
+    </td>
+  </tr>
+</table>
+
+### More projects
+
+- [**Resonance**](https://github.com/DavidSerret/Resonance): find particles in real CERN collision data, on Android
+- [**Ignisensing**](https://github.com/DavidSerret/ignisensing-analytics): fire history of Indonesia, NASA Space Apps 2026 team project
+- [**Routr**](https://github.com/DavidSerret/routr): flight search with several airports at once
+
+---
+
 ### About
 
 Software Engineering student at **SDU Sønderborg** (Denmark) and Physics student at **UNED** (Spain) — simultaneously. I build full-stack systems, think about hard problems, and write occasionally.
@@ -33,20 +90,6 @@ Software Engineering student at **SDU Sønderborg** (Denmark) and Physics studen
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,nodejs,cs,dotnet,laravel,php,tailwind,supabase,postgres,redis,mongodb,docker,git&perline=8&theme=dark" />
 </p>
-
----
-
-### Projects
-
-| Project | Description | Stack |
-|--------|-------------|-------|
-| [**RAG Engine**](https://rag-engine-gamma.vercel.app) | Document Q&A from scratch — vector search, reranking, cited answers, three domain skins | Next.js · TypeScript · Supabase/pgvector · Cohere |
-| [**Routr**](https://routr-rosy.vercel.app) | Flight search with multi-airport group selection and open-jaw route optimization | Next.js · TypeScript · Duffel API · Redis |
-| [**Strikepool**](https://github.com/DavidSerret/strikepool) | Table reservation system with WhatsApp confirmation flow | Next.js · TypeScript · Supabase |
-| [**DialysisX**](https://github.com/DavidSerret/dialysisX) | Gamified cycling simulation for dialysis ward patients | React Native · ASP.NET Core · C# · MongoDB |
-| [**Happinest**](https://github.com/DavidSerret/Pet-Shelter) | Adoption and volunteer platform for animal shelters | Laravel · PHP · MySQL |
-| [**DeskUp**](https://github.com/DavidSerret/DeskUp) | IoT monitoring for height-adjustable desks | Laravel · MQTT · Tailwind |
-| [**HPO Analyzer**](https://github.com/DavidSerret/HPO) | Desktop tool for industrial heating system analysis | C# · Avalonia · .NET |
 
 ---
 
